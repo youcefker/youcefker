@@ -31,8 +31,8 @@
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***About me ....***
 
-✔ I’m currently starting <b>my 2nd year of PhD</b> about Human Mobility Prediction <br>
-✔ I’m also a <b>Software Engineer</b> with 3 years freelance experience 🧑‍💻
+✔ Defended <b>PhD</b> about AI agents applied to real industry problems. <br>
+✔ I’m also a <b>Software Engineer</b> with 7 years freelance experience 🧑‍💻
  <br>
 ✔ I’m currently Preparing a medium blog series about Deep understanding of Reinforcement Learning field starting from Markov Decision Processes (MDPs) to advanced RL algorithms 👌 <br>
 ✔ I’m looking to collaborate with any **Open - Source RL or Human Mobility tools**<br>
